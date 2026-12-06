@@ -1,0 +1,1 @@
+This folder preserves the original root application from the former rand0 repository. Its original source files and README are retained. Little Universe remains a standalone offline keepsake and is not part of SPARK's engineering navigation. For the canonical engineering platform, see the repository root README.
